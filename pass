@@ -1,0 +1,6 @@
+admin
+password123
+
+net user admin password /add
+
+streamlit run app.py

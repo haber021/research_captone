@@ -1,0 +1,4 @@
+conda create -n pest_detection python=3.9
+conda activate pest_detection
+pip install pandas streamlit plotly opencv-python pillow numpy matplotlib   
+streamlit run app.py
